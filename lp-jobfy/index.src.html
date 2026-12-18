@@ -24,6 +24,14 @@
 @media(min-width:1100px){:root{--sec:104px}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+.cost-end span{display:inline-block}
+p,h1,h2,h3,h4,li,dd{word-break:auto-phrase;line-break:strict}
+h1,h2,h3,h4,summary,.msg,.why p,.cr small,.pt p{text-wrap:balance}
+.cta .tx{white-space:nowrap}
+.cta{font-size:clamp(14.5px,4.25vw,18px);gap:10px;padding-inline:18px}
+.cta svg{width:26px;height:26px}
+@media(min-width:768px){.cta{font-size:18px}.cta svg{width:30px;height:30px}}
+p,li{text-wrap:pretty}
 body{font-family:var(--font);color:var(--ink);background:#fff;line-height:1.85;font-size:15px;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:84px}
 @media(min-width:768px){body{font-size:16px;padding-bottom:0}}
 img{display:block;max-width:100%}
@@ -259,6 +267,7 @@ header .in{display:flex;align-items:center;justify-content:space-between;height:
 .cr.hd .us{background:var(--g);color:#fff;font-size:13px;position:relative}
 .mk2{font-size:22px;font-weight:900;line-height:1}
 .mk2.o{color:var(--g)}.mk2.t{color:#e6a21b}.mk2.x{color:#bbb}
+@media(max-width:360px){.cr{grid-template-columns:1.5fr .7fr 1fr}.cr>div:first-child{font-size:12px;padding-left:8px;word-break:keep-all}.cr>div{padding-inline:5px}}
 .cr small{font-size:10.5px;color:var(--sub);font-weight:500;margin-top:3px}
 .fn{font-size:11.5px;color:var(--sub);margin-top:var(--s1)}
 @media(min-width:768px){.cmp{font-size:15px}.cr{grid-template-columns:1.3fr 1fr 1.2fr}.cr>div{padding:18px 12px}.cr.hd>div{font-size:14px}}
@@ -731,7 +740,7 @@ footer .logo i{background:var(--m);color:var(--gd)}
       <div class="pt rv"><span class="n">2</span><div><h4>時間：20代の1年は、取り戻せない</h4><p>今日が、これから先でいちばん若い日。動くほど、選べる道は広がります。</p></div></div>
       <div class="pt rv"><span class="n">3</span><div><h4>選択肢：年齢とともに狭まりやすい</h4><p>未経験を歓迎する求人は、若いうちほど見つけやすい傾向があります。</p></div></div>
     </div>
-    <p class="cost-end rv">ただしこれは、<b>「動いた人」だけが手にできる差</b>です。<br>必要なのは大きな決断ではなく、<b>30秒の一歩</b>だけ。</p>
+    <p class="cost-end rv"><span>ただしこれは、</span><span><b>「動いた人」だけが</b></span><span><b>手にできる差</b>です。</span><br><span>必要なのは</span><span>大きな決断ではなく、</span><span><b>30秒の一歩</b>だけ。</span></p>
     <div class="cta-wrap"><a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>今日、最初の一歩を踏み出す</span><span class="ar">›</span></a></div>
   </div>
 </section>
