@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ジョブファイ｜20代・未経験特化のキャリア支援｜LINEで無料相談</title>
+<meta name="description" content="一人で悩む10時間より、プロと向き合う1時間。20代・未経験特化のキャリア支援「ジョブファイ」。内定率95%以上・年収アップ率96%以上・定着率97%以上。LINEで30分の無料相談から。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   モバイルファースト：基準は幅375px。768px / 1100px で拡張
+   余白は 8 / 16 / 24 / 40 / 64 のルールで統一
+   ========================================================= */
+:root{
+  --g:#2f9461; --gd:#14513a; --m:#8cc99b; --ml:#e9f6ec; --ml2:#f5fbf6; --cream:#fffbe8;
+  --y:#ffd84d; --line:#06c755; --lined:#049a40; --ink:#1b2b24; --sub:#586b62; --red:#e0523f; --redl:#fdeceb;
+  --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:64px; --sec:56px; --r:16px;
+  --sh:0 6px 20px rgba(20,81,58,.10);
+  --font:'Noto Sans JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif; --num:'Outfit','Noto Sans JP',sans-serif;
+}
+@media(min-width:768px){:root{--sec:88px;--r:20px}}
+@media(min-width:1100px){:root{--sec:104px}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:#fff;line-height:1.85;font-size:15px;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:84px}
+@media(min-width:768px){body{font-size:16px;padding-bottom:0}}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:1080px;margin-inline:auto;padding-inline:20px}
+@media(min-width:768px){.wrap{padding-inline:32px}}
+.sec{padding-block:var(--sec)}
+.bg-ml{background:var(--ml)}.bg-ml2{background:var(--ml2)}.bg-cream{background:var(--cream)}
+.num{font-family:var(--num)}
+
+/* ---- 見出し部品 ---- */
+.band{background:var(--m);color:#fff;text-align:center;font-weight:900;font-size:14px;letter-spacing:.14em;padding:10px 16px;line-height:1.4}
+@media(min-width:768px){.band{font-size:16px;padding:12px}}
+.h2{font-size:clamp(21px,6vw,36px);font-weight:900;line-height:1.55;text-align:center;margin:var(--s3) 0 var(--s2);text-wrap:balance}
+.h2 mark{background:linear-gradient(transparent 62%,var(--y) 62%);color:inherit;padding:0 .08em}
+.h2 .lg{color:var(--g)}
+.lead{font-size:15px;color:var(--sub);text-align:left;max-width:680px;margin-inline:auto}
+.lead p+p{margin-top:var(--s2)}
+.lead b{color:var(--ink)}
+@media(min-width:768px){.lead{text-align:center;font-size:16px}}
+.sec-head{margin-bottom:var(--s4)}
+.sub-h{font-size:18px;font-weight:900;line-height:1.5;text-align:center;margin-bottom:var(--s2);text-wrap:balance}
+@media(min-width:768px){.sub-h{font-size:22px}}
+
+/* ---- CTA ---- */
+.cta-wrap{text-align:center}
+.cta-tip{display:inline-block;position:relative;background:var(--y);color:var(--ink);font-weight:900;font-size:13px;padding:5px 16px;border-radius:999px;margin-bottom:14px}
+.cta-tip::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:var(--y);transform:translateX(-50%) rotate(45deg);border-radius:2px}
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:440px;margin-inline:auto;padding:16px 22px;border-radius:999px;background:var(--line);color:#fff;font-weight:900;font-size:18px;line-height:1.3;border-bottom:5px solid var(--lined);box-shadow:0 12px 20px -10px rgba(6,199,85,.6);transition:transform .15s,border-width .15s;-webkit-tap-highlight-color:transparent}
+.cta:hover{transform:translateY(2px);border-bottom-width:3px}
+.cta:active{transform:translateY(4px);border-bottom-width:1px}
+.cta svg{width:30px;height:30px;flex:none}
+.cta .tx{display:flex;flex-direction:column;text-align:left}
+.cta small{font-size:11.5px;font-weight:700;opacity:.95}
+.cta .ar{margin-left:auto;font-size:20px}
+.cta-note{margin-top:var(--s2);font-size:12.5px;color:var(--sub);text-align:center}
+.checks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:var(--s2);font-size:13px;font-weight:700}
+.checks li{display:flex;align-items:center;gap:5px}
+.checks li::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.6L12 5.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* ---- 写真（後ろに色ブロックをずらす：Figma原案の見せ方） ---- */
+.ph{position:relative;isolation:isolate}
+.ph::before{content:"";position:absolute;inset:10px -10px -10px 10px;background:var(--m);border-radius:var(--r);z-index:-1}
+.ph img{width:100%;border-radius:var(--r);object-fit:cover;background:var(--ml)}
+.ph.rev::before{inset:10px 10px -10px -10px}
+.cap{font-size:11px;color:var(--sub);margin-top:var(--s2);text-align:center}
+
+/* ---- ヘッダー ---- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e3efe7}
+header .in{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:19px;color:var(--gd)}
+.logo i{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--g);color:#fff;font-style:normal;font-family:var(--num);font-weight:900;font-size:18px}
+.hnav{display:none}
+.hcta{background:var(--line);color:#fff;font-weight:900;font-size:13px;padding:9px 16px;border-radius:999px;border-bottom:3px solid var(--lined)}
+@media(min-width:900px){
+  header .in{height:68px}
+  .hnav{display:flex;gap:28px;font-weight:700;font-size:14px;color:var(--sub)}
+  .hnav a:hover{color:var(--g)}
+}
+
+/* ---- HERO ---- */
+.hero{background:linear-gradient(180deg,var(--ml) 0,#fff 100%);padding:80px 0 var(--s4);position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:var(--m);opacity:.28}
+.hero::before{width:300px;height:300px;right:-120px;top:40px}
+.hero::after{width:180px;height:180px;left:-80px;bottom:30%}
+.hero-grid{position:relative;z-index:1;display:grid;gap:var(--s3);grid-template-areas:"copy" "photo" "cta"}
+.hero-copy{grid-area:copy;text-align:center}
+.kicker{display:inline-block;background:var(--g);color:#fff;font-weight:900;font-size:13px;padding:5px 14px;border-radius:6px;letter-spacing:.04em}
+.hero h1{font-size:clamp(27px,7.8vw,54px);font-weight:900;line-height:1.4;margin-top:var(--s2);letter-spacing:-.01em}
+.hero h1 .s{display:block;font-size:.56em;color:var(--sub);font-weight:700;margin-bottom:4px;letter-spacing:.02em}
+.hero h1 mark{background:var(--y);color:var(--ink);padding:0 .14em;border-radius:6px}
+.hero-photo{grid-area:photo;position:relative;width:78%;max-width:340px;margin-inline:auto}
+.hero-photo .ph img{aspect-ratio:4/5}
+.badges{display:flex;justify-content:center;gap:8px;margin:-36px -14px 0;position:relative;z-index:3}
+.bd{flex:1;max-width:108px;aspect-ratio:1;border-radius:50%;background:#fff;border:3px solid var(--m);box-shadow:var(--sh);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.1}
+.bd small{font-size:10px;font-weight:700;color:var(--sub);letter-spacing:.02em}
+.bd b{font-family:var(--num);font-weight:900;font-size:27px;color:var(--g);margin-top:3px}
+.bd b i{font-style:normal;font-size:.55em}
+.hero-cta{grid-area:cta}
+.hero-cta .lead{margin-bottom:var(--s3);text-align:left}
+.hero-cta .lead b{color:var(--g)}
+@media(min-width:768px){
+  .hero{padding:112px 0 var(--s5)}
+  .hero-grid{grid-template-columns:1.1fr .9fr;grid-template-areas:"copy photo" "cta photo";column-gap:var(--s5);align-items:center}
+  .hero-copy{text-align:left;align-self:end}
+  .hero-photo{width:100%;max-width:400px}
+  .hero-cta{align-self:start}
+  .hero-cta .lead{text-align:left;margin-inline:0}
+  .hero-cta .cta,.hero-cta .cta-wrap{margin-inline:0;text-align:left}
+  .hero-cta .checks{justify-content:flex-start}
+  .bd b{font-size:30px}
+}
+
+/* ---- お悩み ---- */
+.worry-grid{display:grid;gap:var(--s3);align-items:center}
+.worry-list{display:grid;gap:12px}
+.worry-list li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;background:#fff;border:2px solid var(--m);border-radius:12px;font-weight:700;line-height:1.6}
+.worry-list li::before{content:"";flex:none;margin-top:2px;width:24px;height:24px;border:2.5px solid var(--g);border-radius:6px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%232f9461' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.worry-ph{max-width:320px;margin-inline:auto;width:84%}
+.worry-ph img{aspect-ratio:4/5}
+.worry-ph .bub{position:absolute;left:-14px;bottom:18px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:8px 12px;font-weight:900;font-size:13px;line-height:1.4;z-index:2;max-width:78%}
+.worry-ph .bub::after{content:"";position:absolute;left:22px;top:100%;border:7px solid transparent;border-top-color:var(--ink)}
+.tail{margin-top:var(--s4);text-align:center}
+.tail .arrow{display:block;width:0;height:0;margin:0 auto var(--s2);border:22px solid transparent;border-top:20px solid var(--g);border-bottom:0}
+.tail p{font-size:clamp(17px,4.6vw,24px);font-weight:900;line-height:1.7}
+.tail p em{font-style:normal;color:var(--red)}
+@media(min-width:768px){.worry-grid{grid-template-columns:1.2fr .8fr;gap:var(--s5)}}
+
+/* ---- 教育①：3つの落とし穴 ---- */
+.trap-list{display:grid;gap:var(--s3);margin-top:var(--s4)}
+.trap{background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;border:1px solid #dcebe1}
+.trap-h{background:var(--red);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;font-weight:900;font-size:14px}
+.trap-h b{font-family:var(--num);font-size:12px;background:#fff;color:var(--red);border-radius:4px;padding:1px 8px;letter-spacing:.1em}
+.trap h3{font-size:18px;font-weight:900;line-height:1.55;padding:var(--s3) var(--s3) var(--s2)}
+.trap-b{padding:0 var(--s3) var(--s3);display:grid;gap:12px}
+.tr{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;font-size:14.5px;line-height:1.75}
+.tr .mk{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:900;font-size:15px;color:#fff}
+.tr.ng .mk{background:var(--red)}.tr.ok .mk{background:var(--g)}
+.tr dt{font-weight:900;font-size:12.5px;color:var(--sub)}
+.tr.ok{background:var(--ml);border-radius:12px;padding:12px}
+.tr.ok .mk{margin-top:2px}
+@media(min-width:900px){.trap-list{grid-template-columns:repeat(3,1fr);align-items:stretch}.trap h3{font-size:19px}}
+
+/* ---- 教育②：正しい順番 ---- */
+.order{margin-top:var(--s5);background:#fff;border-radius:var(--r);padding:var(--s3) var(--s2);border:2px dashed var(--m)}
+.order h3{font-size:18px;font-weight:900;text-align:center;line-height:1.55;margin-bottom:var(--s3)}
+.order h3 mark{background:linear-gradient(transparent 62%,var(--y) 62%)}
+.lane{border-radius:14px;padding:var(--s2);margin-bottom:var(--s2)}
+.lane.bad{background:#f4f4f2}.lane.good{background:var(--ml)}
+.lane-t{font-weight:900;font-size:13px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.lane.bad .lane-t{color:#777}.lane.good .lane-t{color:var(--g)}
+.lane-t i{font-style:normal;font-size:11px;padding:2px 10px;border-radius:999px;color:#fff;background:#999}
+.lane.good .lane-t i{background:var(--g)}
+.chips{display:grid;gap:0}
+.chip{position:relative;padding:10px 14px;border-radius:10px;font-weight:900;font-size:14px;text-align:center;background:#fff;border:2px solid #cfcfcf;color:#666}
+.lane.good .chip{border-color:var(--g);color:var(--gd)}
+.chip+.chip{margin-top:20px}
+.chip+.chip::before{content:"";position:absolute;left:50%;top:-14px;transform:translateX(-50%);border:7px solid transparent;border-top:8px solid #aaa;border-bottom:0}
+.lane.good .chip+.chip::before{border-top-color:var(--g)}
+.chip.end{background:#ffe8e5;border-color:var(--red);color:var(--red)}
+.lane.good .chip.end{background:var(--g);color:#fff}
+.chip small{display:block;font-weight:500;font-size:11px;opacity:.85}
+@media(min-width:768px){
+  .order{padding:var(--s4)}
+  .chips{grid-auto-flow:column;grid-auto-columns:1fr;gap:28px}
+  .chip+.chip{margin-top:0}
+  .chip+.chip::before{left:-20px;top:50%;transform:translateY(-50%);border:8px solid transparent;border-left:9px solid #aaa;border-right:0}
+  .lane.good .chip+.chip::before{border-left-color:var(--g)}
+}
+
+/* ---- 教育③：20代の今 ---- */
+.now{margin-top:var(--s5)}
+.now-grid{display:grid;gap:var(--s3);align-items:center}
+.now-pts{display:grid;gap:12px}
+.pt{display:grid;grid-template-columns:52px 1fr;gap:12px;background:#fff;border-radius:14px;padding:14px;box-shadow:var(--sh);align-items:start}
+.pt .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font-family:var(--num);font-weight:900;font-size:19px}
+.pt h4{font-size:15.5px;font-weight:900;line-height:1.5;margin-bottom:2px}
+.pt p{font-size:13.5px;color:var(--sub);line-height:1.7}
+.now-ph img{aspect-ratio:4/3}
+@media(min-width:768px){.now-grid{grid-template-columns:.9fr 1.1fr;gap:var(--s5)}}
+
+/* ---- 解決 ---- */
+.advisors{display:flex;gap:var(--s2);justify-content:center;margin:var(--s3) auto var(--s4);max-width:460px}
+.adv{flex:1;text-align:center}
+.adv .ph img{aspect-ratio:4/5;border-radius:50% 50% var(--r) var(--r)}
+.adv .ph::before{border-radius:50% 50% var(--r) var(--r)}
+.adv b{display:block;margin-top:var(--s2);font-size:13px;line-height:1.5}
+.sup-list{display:grid;gap:var(--s2)}
+.sup{display:grid;grid-template-columns:72px 1fr;gap:var(--s2);background:#fff;border-radius:var(--r);padding:var(--s3) var(--s2);border:2px solid var(--m);position:relative}
+.sup .ic{width:72px;height:72px;border-radius:50%;background:var(--ml);display:grid;place-items:center;color:var(--gd);border:2px solid var(--m)}
+.sup .ic svg{width:36px;height:36px}
+.sup .tag{display:inline-block;background:var(--g);color:#fff;font-size:11px;font-weight:900;padding:2px 10px;border-radius:4px;margin-bottom:4px;letter-spacing:.08em}
+.sup h3{font-size:18px;font-weight:900;line-height:1.5;margin-bottom:4px}
+.sup p{font-size:14px;color:var(--sub);line-height:1.75}
+.sup .fix{margin-top:10px;font-size:12.5px;font-weight:900;color:var(--g);background:var(--ml);border-radius:6px;padding:4px 10px;display:inline-block}
+@media(min-width:900px){.sup-list{grid-template-columns:repeat(3,1fr)}.sup{grid-template-columns:1fr;text-align:center;justify-items:center;padding-top:var(--s4)}}
+
+/* ---- 中間CTA ---- */
+.mid{background:var(--cream);border-top:3px solid var(--y);border-bottom:3px solid var(--y);padding:var(--s4) 0}
+.mid h3{font-size:clamp(19px,5.2vw,28px);font-weight:900;text-align:center;line-height:1.6;margin-bottom:var(--s3)}
+.mid h3 em{font-style:normal;color:var(--red)}
+
+/* ---- 理由 ---- */
+.rs-list{display:grid;gap:var(--s3)}
+.rs{background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;border:1px solid #dcebe1}
+.rs-top{display:grid;grid-template-columns:88px 1fr;gap:var(--s2);align-items:center;padding:var(--s3) var(--s3) var(--s2)}
+.rs-stat{width:88px;height:88px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;border:4px solid var(--ml);box-shadow:0 0 0 2px var(--g)}
+.rs-stat b{font-family:var(--num);font-weight:900;font-size:32px}
+.rs-stat b i{font-style:normal;font-size:.55em}
+.rs-stat small{font-size:10px;font-weight:700;margin-top:3px}
+.rs-top .pt-lb{font-family:var(--num);font-weight:800;color:var(--g);font-size:12px;letter-spacing:.16em}
+.rs h3{font-size:19px;font-weight:900;line-height:1.5}
+.rs-b{padding:0 var(--s3) var(--s3)}
+.rs-b p{font-size:14.5px;line-height:1.85;color:var(--sub)}
+.why{margin-top:var(--s2);background:var(--ml);border-radius:12px;padding:var(--s2)}
+.why b{display:inline-block;background:var(--gd);color:#fff;font-size:11px;padding:2px 10px;border-radius:4px;letter-spacing:.08em;margin-bottom:6px}
+.why p{font-size:13.5px;color:var(--ink)}
+@media(min-width:900px){.rs-list{grid-template-columns:repeat(3,1fr)}.rs-top{grid-template-columns:1fr;justify-items:center;text-align:center}}
+
+/* ---- 比較 ---- */
+.cmp{border-radius:var(--r);overflow:hidden;border:2px solid var(--m);background:#fff;font-size:13px}
+.cr{display:grid;grid-template-columns:1.25fr .8fr 1fr;border-bottom:1px solid #e1eee5}
+.cr:last-child{border-bottom:0}
+.cr>div{padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;line-height:1.5}
+.cr>div:first-child{align-items:flex-start;text-align:left;padding-left:12px;font-weight:900;background:var(--ml2)}
+.cr.hd>div{font-size:12px;font-weight:900;background:#eee;color:#666;padding-block:12px}
+.cr.hd>div:first-child{background:#eee}
+.cr .us{background:#effbf2}
+.cr.hd .us{background:var(--g);color:#fff;font-size:13px;position:relative}
+.mk2{font-size:22px;font-weight:900;line-height:1}
+.mk2.o{color:var(--g)}.mk2.t{color:#e6a21b}.mk2.x{color:#bbb}
+.cr small{font-size:10.5px;color:var(--sub);font-weight:500;margin-top:3px}
+.fn{font-size:11.5px;color:var(--sub);margin-top:var(--s1)}
+@media(min-width:768px){.cmp{font-size:15px}.cr{grid-template-columns:1.3fr 1fr 1.2fr}.cr>div{padding:18px 12px}.cr.hd>div{font-size:14px}}
+
+/* ---- 事例 ---- */
+.case-row{display:flex;gap:var(--s2);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:6px 20px 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.case-row::-webkit-scrollbar{display:none}
+.case{flex:0 0 84%;max-width:360px;scroll-snap-align:center;background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;border:1px solid #dcebe1}
+.case-ph{position:relative}
+.case-ph img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%;background:var(--ml)}
+.case-ph .lb{position:absolute;left:12px;top:12px;background:var(--g);color:#fff;font-family:var(--num);font-weight:800;font-size:12px;letter-spacing:.14em;padding:3px 12px;border-radius:4px}
+.case-ph .up{position:absolute;right:12px;bottom:-22px;background:var(--y);border:3px solid #fff;color:var(--ink);border-radius:14px;padding:6px 14px;line-height:1;text-align:center;box-shadow:var(--sh)}
+.case-ph .up b{font-family:var(--num);font-weight:900;font-size:28px;color:var(--red)}
+.case-ph .up b span{font-family:var(--font);font-size:13px;color:var(--ink)}
+.case-ph .up small{display:block;font-size:10px;font-weight:900;margin-top:2px}
+.case-b{padding:var(--s3) var(--s2) var(--s3)}
+.case-b .who{font-size:12px;font-weight:700;color:var(--sub);margin-bottom:4px}
+.case-b h3{font-size:17px;font-weight:900;line-height:1.55;margin-bottom:var(--s2)}
+.ba{display:grid;grid-template-columns:1fr 24px 1fr;align-items:stretch;gap:4px}
+.ba div{background:var(--ml2);border-radius:10px;padding:10px 6px;text-align:center;font-size:12.5px;font-weight:700;line-height:1.5;display:flex;flex-direction:column;justify-content:center;border:1px solid #dcebe1}
+.ba div small{font-size:10px;color:var(--sub);letter-spacing:.1em;font-weight:900}
+.ba div.af{background:#effbf2;border:2px solid var(--g)}
+.ba i{align-self:center;text-align:center;font-style:normal;color:var(--g);font-weight:900}
+.pay{margin:var(--s2) 0;display:flex;align-items:baseline;justify-content:center;gap:8px;font-family:var(--num);font-weight:900;font-size:17px;color:var(--sub)}
+.pay b{font-size:30px;color:var(--g)}
+.pay span{font-family:var(--font);font-size:12px}
+.voice{background:var(--cream);border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.75;color:var(--ink);position:relative}
+.swipe{display:flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:700;color:var(--sub);margin-top:2px}
+.swipe::before,.swipe::after{content:"";width:28px;height:2px;background:var(--m)}
+@media(min-width:900px){.case-row{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin-inline:0;padding:var(--s3) 0}.case{flex:none;max-width:none}.swipe{display:none}}
+
+/* ---- 当日の流れ ---- */
+.day-grid{display:grid;gap:var(--s4);align-items:start}
+.tl{position:relative;display:grid;gap:var(--s3)}
+.tl::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:3px;background:var(--m)}
+.tl li{position:relative;padding-left:64px}
+.tl .t{position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1.1;border:3px solid #fff;box-shadow:0 0 0 2px var(--g)}
+.tl .t b{font-family:var(--num);font-size:13px}.tl .t small{font-size:9px}
+.tl h4{font-size:16.5px;font-weight:900;line-height:1.5}
+.tl p{font-size:14px;color:var(--sub);line-height:1.75;margin-top:2px}
+.take{background:#fff;border:2px solid var(--g);border-radius:var(--r);padding:var(--s3) var(--s2) var(--s3);position:relative;margin-top:var(--s3)}
+.take h4{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;font-weight:900;font-size:14px;padding:3px 18px;border-radius:999px;white-space:nowrap}
+.take ul{display:grid;gap:10px;margin-top:6px}
+.take li{display:flex;gap:10px;font-weight:700;font-size:14.5px;line-height:1.6}
+.take li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.6L12 5.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.day-ph img{aspect-ratio:4/3}
+@media(min-width:900px){.day-grid{grid-template-columns:1fr 1fr;gap:var(--s5)}}
+
+/* ---- 流れ ---- */
+.flow-grid{display:grid;gap:var(--s4);align-items:center}
+.steps{display:grid;gap:0}
+.step{display:grid;grid-template-columns:56px 1fr;gap:var(--s2);position:relative;padding-bottom:var(--s3)}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:27px;top:56px;bottom:0;width:3px;background:repeating-linear-gradient(var(--m) 0 6px,transparent 6px 12px)}
+.step:last-child::before{display:none}
+.step .sn{width:56px;height:56px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-weight:900}
+.step .sn small{font-size:9px;letter-spacing:.1em}.step .sn b{font-family:var(--num);font-size:22px}
+.step h3{font-size:17px;font-weight:900;line-height:1.5}
+.step p{font-size:14px;color:var(--sub);line-height:1.75}
+.step .tm{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:900;color:var(--g);background:var(--ml);padding:1px 10px;border-radius:999px}
+/* チャット画面 */
+.phone{width:min(270px,80%);margin-inline:auto;border-radius:36px;background:#101612;padding:9px;box-shadow:0 16px 36px -12px rgba(0,0,0,.4)}
+.scr{border-radius:28px;overflow:hidden;background:#dcebe0;color:var(--ink)}
+.chh{background:#fff;padding:18px 14px 10px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #e3ece6}
+.chh img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.chh b{display:block;font-size:12.5px;line-height:1.3}
+.chh small{font-size:10px;color:var(--lined);font-weight:700}
+.chb{padding:14px 10px 18px;display:grid;gap:8px;font-size:12px;line-height:1.6;min-height:250px;align-content:start}
+.msg{max-width:84%;padding:8px 12px;border-radius:14px;color:var(--ink)}
+.msg.l{background:#fff;border-top-left-radius:3px;justify-self:start}
+.msg.r{background:#8de055;border-top-right-radius:3px;justify-self:end;font-weight:700}
+.msg b{color:var(--lined)}
+.qk{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.qk span{background:var(--ml);padding:2px 9px;border-radius:999px;font-size:10.5px;font-weight:700;color:var(--gd)}
+@media(min-width:900px){.flow-grid{grid-template-columns:1.1fr .9fr;gap:var(--s5)}}
+
+/* ---- FAQ ---- */
+.faq-list{display:grid;gap:12px;max-width:820px;margin-inline:auto}
+details{background:#fff;border-radius:14px;border:2px solid var(--m);overflow:hidden}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:32px 1fr 24px;gap:12px;align-items:center;padding:16px;font-weight:900;font-size:15px;line-height:1.55}
+summary::-webkit-details-marker{display:none}
+summary .q{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--g);color:#fff;font-family:var(--num)}
+summary .pm{position:relative;width:24px;height:24px;border-radius:50%;background:var(--ml)}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:6px;right:6px;top:11px;height:2px;background:var(--g);transition:.2s}
+summary .pm::after{transform:rotate(90deg)}
+details[open] .pm::after{transform:none}
+details[open]{border-color:var(--g)}
+.ans{display:grid;grid-template-columns:32px 1fr;gap:12px;padding:0 16px 18px;font-size:14px;color:var(--sub);line-height:1.8}
+.ans .a{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--y);color:var(--ink);font-weight:900;font-family:var(--num)}
+.ans b{color:var(--ink)}
+
+/* ---- 1年後 ---- */
+.future{display:grid;gap:var(--s3);margin-top:var(--s4)}
+.fu{border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:var(--sh);border:2px solid #d8d8d4}
+.fu.go{border-color:var(--g)}
+.fu img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 30%}
+.fu.stay img{filter:grayscale(1) brightness(.85)}
+.fu-b{padding:var(--s2) var(--s3) var(--s3)}
+.fu .lb{display:inline-block;font-weight:900;font-size:12px;color:#fff;background:#8a8a85;padding:2px 12px;border-radius:4px;margin-bottom:6px}
+.fu.go .lb{background:var(--g)}
+.fu h4{font-size:17px;font-weight:900;line-height:1.55;margin-bottom:6px}
+.fu li{font-size:14px;line-height:1.7;padding-left:20px;position:relative;color:var(--sub)}
+.fu li::before{position:absolute;left:0;top:0;font-weight:900}
+.fu.stay li::before{content:"△";color:#999}.fu.go li::before{content:"◎";color:var(--g)}
+@media(min-width:768px){.future{grid-template-columns:1fr 1fr}}
+
+/* ---- 最終CTA ---- */
+.final{background:var(--gd);color:#fff;padding:var(--sec) 0;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:var(--g);opacity:.35;right:-140px;top:-120px}
+.final .wrap{position:relative}
+.final h2{font-size:clamp(26px,7.4vw,46px);font-weight:900;line-height:1.5;text-align:center;text-wrap:balance}
+.final h2 mark{background:none;color:var(--y)}
+.final .lead{color:rgba(255,255,255,.9);margin:var(--s3) auto var(--s4);text-align:left}
+.final .lead b{color:var(--y)}
+@media(min-width:768px){.final .lead{text-align:center}}
+.final-card{background:#fff;color:var(--ink);border-radius:var(--r);padding:var(--s4) var(--s3) var(--s3);max-width:520px;margin-inline:auto;position:relative}
+.final-card .rib{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:900;font-size:13px;padding:5px 20px;border-radius:999px;white-space:nowrap}
+.pr{display:grid;gap:8px;margin-bottom:var(--s3)}
+.pr li{display:flex;gap:10px;align-items:center;font-weight:900;font-size:14.5px;background:var(--ml);border-radius:10px;padding:10px 14px}
+.pr li::before{content:"✓";display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:12px}
+.price-row{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-bottom:var(--s2);font-weight:900}
+.price-row small{font-size:13px;color:var(--sub)}
+.price-row b{font-family:var(--num);font-size:64px;line-height:1;color:var(--g)}
+.price-row span{font-size:20px}
+
+footer{background:#0c2a1f;color:rgba(255,255,255,.7);padding:var(--s4) 0 var(--s3);font-size:12.5px;line-height:1.8}
+footer .logo{color:#fff;margin-bottom:var(--s1)}
+footer .logo i{background:var(--m);color:var(--gd)}
+.f-bot{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:11.5px}
+.f-bot div{display:flex;gap:16px}
+
+
+/* ===== 追加：セルフチェック／ストーリー ===== */
+.story{display:grid;gap:var(--s3);align-items:center;margin-bottom:var(--s4)}
+.story-t{background:#fff;border-left:5px solid var(--g);padding:var(--s3);border-radius:0 var(--r) var(--r) 0;box-shadow:var(--sh);font-size:15px;line-height:2}
+.story-t p+p{margin-top:12px}
+.story-t b{background:linear-gradient(transparent 60%,var(--y) 60%);font-weight:900}
+@media(min-width:768px){.story{grid-template-columns:.8fr 1.2fr;gap:var(--s5)}.story-t{font-size:16.5px}}
+.check{background:#fff;border:3px solid var(--g);border-radius:var(--r);padding:var(--s4) var(--s2) var(--s3);position:relative;margin-top:var(--s4);max-width:760px;margin-inline:auto}
+.check-tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;font-weight:900;font-size:13px;padding:4px 18px;border-radius:999px;white-space:nowrap;letter-spacing:.06em}
+.check h3{font-size:17px;font-weight:900;text-align:center;line-height:1.5;margin-bottom:var(--s2)}
+.chk-list{display:grid;gap:10px}
+.chk-list label{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border:2px solid #cfe5d6;border-radius:12px;font-weight:700;cursor:pointer;line-height:1.6;font-size:14.5px;transition:background .15s,border-color .15s;-webkit-tap-highlight-color:transparent}
+.chk-list input{position:absolute;opacity:0;pointer-events:none}
+.chk-list .bx{flex:none;margin-top:1px;width:26px;height:26px;border:2.5px solid var(--g);border-radius:7px;background:#fff;display:grid;place-items:center;color:#fff;font-size:16px;font-weight:900;line-height:1;transition:.15s}
+.chk-list .bx::after{content:"✓";opacity:0;transform:scale(.4);transition:.15s}
+.chk-list input:checked+.bx{background:var(--g)}
+.chk-list input:checked+.bx::after{opacity:1;transform:none}
+.chk-list label:has(input:checked){background:var(--ml);border-color:var(--g)}
+.meter{margin-top:var(--s3);background:var(--ml2);border-radius:14px;padding:var(--s2);border:1px solid #d5eadb}
+.meter-top{display:flex;justify-content:space-between;align-items:baseline;font-weight:900;font-size:14px;margin-bottom:8px}
+.meter-top b{font-family:var(--num);font-size:24px;color:var(--g)}
+.meter-bar{height:14px;background:#dcebe0;border-radius:14px;overflow:hidden}
+.meter-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--y));transition:width .4s}
+.meter-msg{margin-top:12px;font-weight:700;font-size:14.5px;line-height:1.8;min-height:3.6em}
+.meter-cta{margin-top:var(--s2)}
+.meter-cta[hidden]{display:none}
+
+/* ===== 追加：教育（トラップ画像・書き換え例） ===== */
+.trap-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--ml)}
+.rewrite{margin-top:var(--s5);max-width:720px;margin-inline:auto}
+.rewrite .sub-h .eg{display:block;font-size:12px;font-weight:700;color:var(--sub);margin-top:4px}
+.paper{position:relative;background:#fff;border-radius:12px;padding:var(--s3) var(--s3) var(--s2);box-shadow:var(--sh);border:1px solid #dfe8e2;margin-top:var(--s3);line-height:1.9;font-size:15px;background-image:repeating-linear-gradient(transparent 0 31px,#eef3ef 31px 32px)}
+.paper .lb{position:absolute;top:-12px;left:16px;font-family:var(--num);font-weight:800;font-size:12px;letter-spacing:.12em;color:#fff;background:#8a8a85;padding:2px 12px;border-radius:4px}
+.paper.good{border:2px solid var(--g)}
+.paper.good .lb{background:var(--g)}
+.paper mark{background:linear-gradient(transparent 60%,var(--y) 60%);font-weight:900}
+.paper small{display:block;margin-top:8px;color:var(--red);font-weight:700;font-size:12.5px;background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;background:#fff}
+.tags span{background:var(--ml);color:var(--gd);font-weight:900;font-size:12px;padding:3px 12px;border-radius:999px}
+.flip{display:flex;justify-content:center;margin-top:var(--s2)}
+.flip span{position:relative;background:var(--gd);color:#fff;font-weight:900;font-size:13px;padding:6px 18px 6px 34px;border-radius:999px}
+.flip span::before{content:"▼";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--y)}
+
+/* ===== 追加：動かないコスト（損失回避） ===== */
+.cost{background:var(--gd);color:#fff}
+.cost .h2{color:#fff}
+.cost .h2 mark{background:var(--y);color:var(--ink);padding:.04em .28em;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cost .lead{color:rgba(255,255,255,.88)}
+.cost .lead b{color:var(--y)}
+.cost-card{background:#fff;color:var(--ink);border-radius:var(--r);padding:var(--s3) var(--s2) var(--s2);margin-top:var(--s4);max-width:640px;margin-inline:auto}
+.cost-card .ct{font-weight:900;text-align:center;font-size:16px;margin-bottom:var(--s2)}
+.cb{display:grid;grid-template-columns:40px 1fr 104px;gap:10px;align-items:center;margin:12px 0;font-weight:900}
+.cb span{font-size:14px;color:var(--sub)}
+.cb i{display:block;height:22px;background:#eef3ef;border-radius:6px;overflow:hidden}
+.cb i::after{content:"";display:block;height:100%;width:0;background:var(--g);border-radius:6px;transition:width 1.2s cubic-bezier(.2,.8,.2,1) .2s}
+.cb:last-of-type i::after{background:var(--red)}
+.cost-card.in .cb i::after{width:var(--w)}
+.cb b{font-family:var(--num);font-size:17px;text-align:right;white-space:nowrap}
+.cb:last-of-type b{color:var(--red);font-size:19px}
+.cn{font-size:11.5px;color:var(--sub);margin-top:var(--s2);line-height:1.7}
+.cost-pts{display:grid;gap:12px;margin:var(--s4) auto 0;max-width:640px}
+.cost-pts .pt{background:rgba(255,255,255,.08);box-shadow:none;border:1px solid rgba(255,255,255,.2);color:#fff}
+.cost-pts .pt p{color:rgba(255,255,255,.8)}
+.cost-pts .pt .n{background:var(--y);color:var(--gd)}
+.cost-end{margin:var(--s4) auto var(--s3);text-align:center;font-weight:900;font-size:clamp(17px,4.6vw,22px);line-height:1.8;max-width:640px}
+.cost-end b{color:var(--y)}
+
+/* ===== 追加：想い／向き不向き／安心 ===== */
+.mission{display:grid;gap:var(--s4);align-items:center;margin-bottom:var(--s4)}
+.mission .ph img{aspect-ratio:4/3}
+.mission-t{font-size:15px;line-height:2}
+.mission-t p+p{margin-top:var(--s2)}
+.mission-t b{background:linear-gradient(transparent 60%,var(--y) 60%)}
+.mission-t .sign{font-weight:900;text-align:right;color:var(--gd);margin-top:var(--s3)}
+@media(min-width:768px){.mission{grid-template-columns:1fr 1fr;gap:var(--s5)}.mission-t{font-size:16px}}
+.fit-grid{display:grid;gap:var(--s3);margin-top:var(--s4)}
+.fit{background:#fff;border-radius:var(--r);overflow:hidden;border:2px solid var(--g)}
+.fit h3{background:var(--g);color:#fff;font-size:16px;font-weight:900;padding:12px var(--s3)}
+.fit.no{border-color:#c9c9c4}.fit.no h3{background:#8a8a85}
+.fit ul{padding:var(--s2) var(--s3) var(--s3);display:grid;gap:10px}
+.fit li{display:flex;gap:10px;font-weight:700;font-size:14.5px;line-height:1.7}
+.fit li::before{flex:none;font-weight:900;color:var(--g);content:"◎"}
+.fit.no li::before{content:"ー";color:#999}
+@media(min-width:768px){.fit-grid{grid-template-columns:1fr 1fr}}
+.final-av{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid var(--y);margin:0 auto var(--s2);background:var(--ml)}
+.vows4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:var(--s4);max-width:520px;margin-inline:auto}
+.v4{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:16px 8px;text-align:center;font-weight:900;font-size:13.5px;line-height:1.5}
+.v4 .ic{width:48px;height:48px;border-radius:50%;background:var(--y);color:var(--gd);display:grid;place-items:center;margin:0 auto 8px}
+.v4 .ic svg{width:26px;height:26px}
+.ps{max-width:520px;margin:var(--s4) auto 0;background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:var(--r);padding:var(--s3);font-size:14px;line-height:1.95;color:rgba(255,255,255,.92)}
+.ps>b{display:inline-block;background:var(--y);color:var(--gd);font-family:var(--num);font-weight:900;padding:0 10px;border-radius:4px;margin-bottom:6px}
+.ps p b{color:var(--y)}
+
+
+/* ===== 追加：全セクションの写真枠 ===== */
+.ph.wide{max-width:720px;margin:var(--s3) auto var(--s4)}
+.ph.wide img{aspect-ratio:16/9;object-position:50% 35%}
+.cost .ph::before{background:var(--g)}
+.cost .ph.wide img{filter:saturate(.8) brightness(.9)}
+.rs-img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--ml);display:block}
+.sup{display:block;padding:0;overflow:visible}
+.sup-img{position:relative;margin-bottom:0}
+.sup-img img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:calc(var(--r) - 2px) calc(var(--r) - 2px) 0 0;background:var(--ml);display:block}
+.sup-img .ic{position:absolute;left:var(--s2);bottom:-32px;width:64px;height:64px;background:#fff;box-shadow:var(--sh)}
+.sup-img .ic svg{width:32px;height:32px}
+.sup-b{padding:var(--s2) var(--s2) var(--s3)}
+@media(min-width:900px){.sup{text-align:left;justify-items:stretch;padding-top:0}}
+.step .sn{position:relative;width:64px;height:64px;background:none;border-radius:50%}
+.step{grid-template-columns:64px 1fr}
+.step::before{left:31px;top:68px}
+.step .sn img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--g);background:var(--ml)}
+.step .sn em{position:absolute;right:-6px;top:-6px;width:26px;height:26px;border-radius:50%;background:var(--y);color:var(--ink);font-style:normal;font-family:var(--num);font-weight:900;font-size:14px;display:grid;place-items:center;border:2px solid #fff}
+.ask{display:flex;align-items:center;gap:var(--s2);max-width:820px;margin:var(--s4) auto 0}
+.ask img{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--g);background:var(--ml)}
+.ask p{position:relative;background:#fff;border:2px solid var(--g);border-radius:14px;padding:12px 16px;font-weight:900;font-size:14px;line-height:1.6}
+.ask p::before{content:"";position:absolute;left:-10px;top:50%;transform:translateY(-50%);border:8px solid transparent;border-right:10px solid var(--g);border-left:0}
+
+
+/* ===== 4つのお約束（書面＋ハンコ） ===== */
+.oath{position:relative;background:#fff;color:var(--ink);border-radius:var(--r);padding:var(--s4) var(--s3) var(--s2);max-width:520px;margin:var(--s3) auto var(--s4);box-shadow:0 0 0 4px rgba(255,255,255,.18)}
+.oath-h{text-align:center;padding-right:56px;margin-bottom:var(--s2)}
+.oath-h small{display:block;font-size:12.5px;font-weight:700;color:var(--sub)}
+.oath-h b{display:inline-block;font-size:25px;font-weight:900;color:var(--gd);line-height:1.4;background:linear-gradient(transparent 62%,var(--y) 62%)}
+.seal{position:absolute;top:-26px;right:-4px;width:92px;height:92px;border-radius:50%;border:3px double var(--red);color:var(--red);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg);line-height:1.1;font-weight:900;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.seal i{font-style:normal;font-size:9.5px;letter-spacing:.06em}
+.seal b{font-family:var(--num);font-size:32px;line-height:1.05}
+.oath-list{list-style:none}
+.oath-list li{display:grid;grid-template-columns:54px 1fr;gap:14px;padding:16px 0;border-top:2px dotted #c9e0d0;align-items:center}
+.oath-list .k{width:54px;height:58px;border-radius:8px;background:var(--g);color:#fff;font-family:var(--num);font-weight:900;font-size:25px;line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.oath-list .k small{font-family:var(--font);font-size:10px;font-weight:900;letter-spacing:.1em}
+.oath-list h4{font-size:16.5px;font-weight:900;line-height:1.5}
+.oath-list p{font-size:13px;color:var(--sub);line-height:1.7;margin-top:2px}
+
+/* ===== ポイント札（丸数字をやめて「POINT」札に） ===== */
+.pt{grid-template-columns:52px 1fr}
+.pt .n{width:52px;height:58px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-size:24px;gap:3px}
+.pt .n::before{content:"POINT";font-family:var(--num);font-weight:800;font-size:8.5px;letter-spacing:.08em}
+.pt.vow .n::before{content:"約束";font-family:var(--font);font-size:10px;letter-spacing:.1em}
+.pt.chk .n::before{content:"CHECK"}
+
+/* ---- 固定CTA（スマホ） ---- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #dcebe1;padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky .cta{padding:12px 18px;font-size:16px;border-bottom-width:4px}
+.sticky .cta svg{width:26px;height:26px}
+@media(min-width:768px){.sticky{display:none}}
+
+/* ---- 出現アニメ（控えめ） ---- */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-line" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.5 2 2 5.6 2 10.1c0 4 3.5 7.3 8.3 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.5-1.6 2-3.3 2-4.9C22 5.6 17.5 2 12 2zM8 12.6H6.1c-.3 0-.5-.2-.5-.5V8.4c0-.3.2-.5.5-.5s.5.2.5.5v3.2H8c.3 0 .5.2.5.5s-.2.5-.5.5zm2 0c-.3 0-.5-.2-.5-.5V8.4c0-.3.2-.5.5-.5s.5.2.5.5v3.7c0 .3-.2.5-.5.5zm4.8 0c-.2 0-.4-.1-.4-.3l-1.9-2.6v2.4c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.4c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l1.9 2.6V8.4c0-.3.2-.5.5-.5s.5.2.5.5v3.7c0 .2-.2.4-.5.5zm3.4-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V8.4c0-.3.2-.5.5-.5h1.9c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path d="M8 10.5l1.8 1.8L13.2 9"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5l9-2v18M13 9h7v12M2 21h20"/><path d="M8 9h1M8 13h1M8 17h1M16 13h1M16 17h1"/></g></symbol>
+  <symbol id="i-yen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 7l3.5 5 3.5-5M12 12v6M9 14h6M9 16.5h6"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/><rect x="3" y="3" width="18" height="18" rx="4"/></g></symbol>
+  <symbol id="i-door" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h9l3 2v15M3 21h18M12.5 12.5h.5"/></g></symbol>
+</svg>
+
+<header>
+  <div class="wrap in">
+    <a href="#top" class="logo"><i>J</i>ジョブファイ</a>
+    <nav class="hnav"><a href="#worry">お悩み</a><a href="#know">知っておくべきこと</a><a href="#reasons">選ばれる理由</a><a href="#cases">事例</a><a href="#flow">流れ</a><a href="#faq">Q&amp;A</a></nav>
+    <a class="hcta" href="#contact">無料相談</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">20代・未経験特化 キャリア支援サービス</span>
+      <h1><span class="s">一人で悩む10時間より、</span>プロと向き合う<mark>1時間</mark></h1>
+    </div>
+    <div class="hero-photo">
+      <div class="ph"><img src="assets/photos/hero_woman.jpg" alt="笑顔で語りかけるキャリアアドバイザー"></div>
+      <div class="badges">
+        <div class="bd"><small>平均年収UP率</small><b><span data-count="96">96</span><i>%</i></b></div>
+        <div class="bd"><small>内定率</small><b><span data-count="95">95</span><i>%</i></b></div>
+        <div class="bd"><small>定着率</small><b><span data-count="97">97</span><i>%</i></b></div>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <div class="lead"><p>未経験でも、フリーターでも大丈夫。<b>内定率95%以上・年収アップ率96%以上</b>のプロが、書類づくりから内定後まで、あなたの転職を<b>0円</b>で伴走します。</p></div>
+      <div class="cta-wrap">
+        <span class="cta-tip">相談だけでもOK・完全無料</span>
+        <a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>30秒で予約完了</small>LINEで無料相談してみる</span><span class="ar">›</span></a>
+        <p class="cta-note">お急ぎの方は「30分」からのクイック相談も可能です</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ お悩み ============ -->
+<section class="sec bg-ml2" id="worry" style="padding-top:0">
+  <div class="band">こんなお悩み、ありませんか？</div>
+  <div class="wrap" style="padding-top:var(--sec)">
+    <div class="story">
+      <div class="ph worry-ph rev rv"><img src="assets/photos/worry_woman.jpg" alt="夜、パソコンの前で悩む女性" loading="lazy"><span class="bub">このままで、<br>いいのかな…</span></div>
+      <div class="story-t rv">
+        <p>仕事終わりの帰り道。スマホで転職サイトを開く。</p>
+        <p>でも、<b>何から手をつけていいか分からず</b>、気づけば何もせずに閉じている。</p>
+        <p>「どうせ自分には無理かもしれない」——そう思いながら、また同じ明日が始まる。</p>
+        <p>もし、ひとつでも心当たりがあるなら。<b>それは、あなただけではありません。</b></p>
+      </div>
+    </div>
+
+    <div class="check rv" id="selfcheck">
+      <span class="check-tag">1分セルフチェック</span>
+      <h3>当てはまるものを、タップしてください</h3>
+      <ul class="chk-list">
+        <li><label><input type="checkbox"><span class="bx"></span>今のままだと、10年後の自分が想像できなくて怖い</label></li>
+        <li><label><input type="checkbox"><span class="bx"></span>未経験・フリーターだと、まともな就職は無理だと思っている</label></li>
+        <li><label><input type="checkbox"><span class="bx"></span>毎日仕事だけで終わるのに、給料は一向に増えない</label></li>
+        <li><label><input type="checkbox"><span class="bx"></span>何から始めたらいいのか、そもそも分からない</label></li>
+        <li><label><input type="checkbox"><span class="bx"></span>転職サイトを開いては、何もせず閉じてしまう</label></li>
+        <li><label><input type="checkbox"><span class="bx"></span>自己PRや履歴書に、何を書けばいいか分からない</label></li>
+        <li><label><input type="checkbox"><span class="bx"></span>「入ってみたらブラックだった」が怖くて、踏み出せない</label></li>
+      </ul>
+      <div class="meter">
+        <div class="meter-top"><span>あなたの「転職サイン」</span><b><span id="score">0</span> / 7</b></div>
+        <div class="meter-bar"><i id="mbar"></i></div>
+        <p class="meter-msg" id="mmsg">気になる項目をタップすると、いまの状態をお伝えします。</p>
+        <div class="meter-cta" id="mcta" hidden><div class="cta-wrap"><a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>この悩み、LINEで相談する</span><span class="ar">›</span></a></div></div>
+      </div>
+    </div>
+
+    <div class="tail rv"><span class="arrow"></span>
+      <p>ひとつでも当てはまったなら、<br>それは<em>あなたの能力不足ではありません。</em></p>
+      <p style="font-size:15px;font-weight:500;color:var(--sub);margin-top:var(--s2)">原因は、転職の「ある事実」を<br>誰からも教わっていないだけです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 教育①：落とし穴 ============ -->
+<section id="know" style="background:#fff">
+  <div class="band">知っておいてほしいこと</div>
+  <div class="wrap sec">
+    <div class="sec-head">
+      <h2 class="h2" style="margin-top:0">「頑張っているのに受からない」のは、<br><mark>やり方の順番</mark>が違うだけかもしれません</h2>
+      <div class="lead"><p>転職がうまくいかない原因は、経験やスキルの不足とは限りません。実は、うまくいかない人の多くが、<b>同じ3つの落とし穴</b>にはまっています。</p></div>
+    </div>
+
+    <div class="trap-list">
+      <article class="trap rv">
+        <div class="trap-h"><b>TRAP 1</b>よくある失敗</div>
+        <img class="trap-img" src="assets/photos/trap1.jpg" alt="" loading="lazy">
+        <h3>求人サイトを眺めるところから、始めてしまう</h3>
+        <div class="trap-b">
+          <div class="tr ng"><span class="mk">✕</span><div><dt>ありがちな行動</dt>年収・休日・勤務地などの「条件」だけで求人を探し、数を打って応募する。</div></div>
+          <div class="tr ok"><span class="mk">◯</span><div><dt>企業が本当に見ているのは</dt>「この人は何ができて、うちでどう活躍してくれるのか」。強みが整理されていないと、どの会社にも“刺さらない”応募になります。</div></div>
+        </div>
+      </article>
+      <article class="trap rv">
+        <div class="trap-h"><b>TRAP 2</b>よくある失敗</div>
+        <img class="trap-img" src="assets/photos/trap2.jpg" alt="" loading="lazy">
+        <h3>経験を「事実の羅列」で書いてしまう</h3>
+        <div class="trap-b">
+          <div class="tr ng"><span class="mk">✕</span><div><dt>ありがちな行動</dt>「飲食店で3年間、接客をしていました」とだけ書いて提出する。</div></div>
+          <div class="tr ok"><span class="mk">◯</span><div><dt>企業が本当に見ているのは</dt>「何を工夫し、どんな結果が出たか」。成果と再現性が見えて初めて「会ってみたい」と思われます。アルバイト経験も、伝え方で武器になります。</div></div>
+        </div>
+      </article>
+      <article class="trap rv">
+        <div class="trap-h"><b>TRAP 3</b>よくある失敗</div>
+        <img class="trap-img" src="assets/photos/trap3.jpg" alt="" loading="lazy">
+        <h3>年収・休日の数字だけで、会社を選んでしまう</h3>
+        <div class="trap-b">
+          <div class="tr ng"><span class="mk">✕</span><div><dt>ありがちな行動</dt>求人票の条件が良い会社に、そのまま入社を決める。</div></div>
+          <div class="tr ok"><span class="mk">◯</span><div><dt>本当に大切なのは</dt>求人票に載らない「職場の雰囲気・残業の実態・評価のされ方」。ここを見ずに入社すると早期離職につながり、次の転職がさらに難しくなります。</div></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 教育②：正しい順番 -->
+    <div class="order rv">
+      <h3>転職の成功は、<mark>「順番」</mark>で決まります</h3>
+      <div class="lane bad">
+        <div class="lane-t"><i>NG</i>多くの人がやってしまう順番</div>
+        <div class="chips"><div class="chip">求人を探す</div><div class="chip">手当たり次第に応募</div><div class="chip">書類で落ちる</div><div class="chip end">自信をなくして中断</div></div>
+      </div>
+      <div class="lane good">
+        <div class="lane-t"><i>OK</i>ジョブファイの順番</div>
+        <div class="chips"><div class="chip">強みを言葉にする<small>STEP 1</small></div><div class="chip">通る書類に磨く<small>STEP 2</small></div><div class="chip">合う企業を選ぶ<small>STEP 3</small></div><div class="chip end">内定・条件交渉<small>GOAL</small></div></div>
+      </div>
+    </div>
+
+    <!-- 教育：経験の翻訳 -->
+    <div class="rewrite rv">
+      <h3 class="sub-h">同じ経験でも、伝え方で<span style="color:var(--g)">ここまで変わります</span><span class="eg">書き換え例（イメージ）</span></h3>
+      <div class="ph wide"><img src="assets/photos/rewrite.jpg" alt="履歴書を書く女性" loading="lazy"></div>
+      <div class="paper bad"><span class="lb">BEFORE</span><p>飲食店で3年間、接客のアルバイトをしていました。</p><small>→ 事実だけで、強みが伝わらない</small></div>
+      <div class="flip"><span>プロが「企業の言葉」に翻訳</span></div>
+      <div class="paper good"><span class="lb">AFTER</span><p>お客様の好みを覚えて、一人ひとりに合わせた提案を続け、<mark>常連のお客様が増えるお店づくり</mark>に貢献しました。</p><div class="tags"><span>提案力</span><span>継続力</span><span>観察力</span></div></div>
+      <p class="cap">※伝え方のイメージです。実際の内容は、あなたの経験に合わせて一緒に作ります。</p>
+    </div>
+
+    <!-- 教育③：今がチャンス -->
+    <div class="now rv">
+      <h3 class="sub-h">未経験でも、<span style="color:var(--g)">20代の「今」</span>が最大のチャンスな理由</h3>
+      <div class="now-grid">
+        <div class="ph now-ph rev"><img src="assets/photos/future_man.jpg" alt="明るいオフィスで働く若手社員" loading="lazy"></div>
+        <div class="now-pts">
+          <div class="pt"><span class="n">1</span><div><h4>20代は「ポテンシャル採用」の対象</h4><p>経験よりも、人柄・意欲・伸びしろを重視して採用する企業が多くあります。</p></div></div>
+          <div class="pt"><span class="n">2</span><div><h4>未経験歓迎の求人は「育てる前提」</h4><p>入社後の研修や教育体制を整えたうえで、未経験者を迎える企業が少なくありません。</p></div></div>
+          <div class="pt"><span class="n">3</span><div><h4>年齢が上がるほど、門戸は狭まりやすい</h4><p>だからこそ「いつか」ではなく、動けるうちの「今」が、いちばん選択肢の多い時期です。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 動かないコスト ============ -->
+<section class="cost" id="cost">
+  <div class="band" style="background:var(--g)">動かなかった場合の「見えないコスト」</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">「あと1年だけ、様子を見よう」の<br><mark>本当の値段</mark></h2>
+    <div class="lead"><p>転職を先延ばしにしても、何も失わないように感じます。でも実は、<b>毎年、静かに差がひらいていきます。</b></p></div>
+    <div class="ph wide rv"><img src="assets/photos/cost.jpg" alt="窓の外を見つめる男性" loading="lazy"></div>
+    <div class="cost-card rv">
+      <p class="ct">もし、年収が100万円違ったら…</p>
+      <div class="cb"><span>1年</span><i style="--w:10%"></i><b>100万円</b></div>
+      <div class="cb"><span>3年</span><i style="--w:30%"></i><b>300万円</b></div>
+      <div class="cb"><span>5年</span><i style="--w:50%"></i><b>500万円</b></div>
+      <div class="cb"><span>10年</span><i style="--w:100%"></i><b>1,000万円</b></div>
+      <p class="cn">※ジョブファイの事例（CASE 01：年収+100万円UP）をもとにした単純計算です。結果を保証するものではありません。</p>
+    </div>
+    <div class="cost-pts">
+      <div class="pt rv"><span class="n">1</span><div><h4>お金：差は、積み上がっていく</h4><p>年収の差は、毎月・毎年、同じ働きでも静かに広がります。</p></div></div>
+      <div class="pt rv"><span class="n">2</span><div><h4>時間：20代の1年は、取り戻せない</h4><p>今日が、これから先でいちばん若い日。動くほど、選べる道は広がります。</p></div></div>
+      <div class="pt rv"><span class="n">3</span><div><h4>選択肢：年齢とともに狭まりやすい</h4><p>未経験を歓迎する求人は、若いうちほど見つけやすい傾向があります。</p></div></div>
+    </div>
+    <p class="cost-end rv">ただしこれは、<b>「動いた人」だけが手にできる差</b>です。<br>必要なのは大きな決断ではなく、<b>30秒の一歩</b>だけ。</p>
+    <div class="cta-wrap"><a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>今日、最初の一歩を踏み出す</span><span class="ar">›</span></a></div>
+  </div>
+</section>
+
+<!-- ============ 解決 ============ -->
+<section class="bg-ml" id="solution">
+  <div class="band">ジョブファイなら</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">その3つの落とし穴、<br><mark>プロがすべて引き受けます</mark></h2>
+    <div class="lead"><p>履歴書の作成、求人の厳選、面接の練習、条件の交渉……。転職活動には膨大なエネルギーが必要です。ジョブファイは、キャリア構築の全工程を<b>ゼロから徹底サポート</b>します。</p></div>
+    <div class="advisors rv">
+      <div class="adv"><div class="ph"><img src="assets/photos/advisor_f.jpg" alt="専属キャリアアドバイザー（女性）" loading="lazy"></div><b>専属キャリア<br>アドバイザー</b></div>
+      <div class="adv"><div class="ph rev"><img src="assets/photos/advisor_m.jpg" alt="専属キャリアアドバイザー（男性）" loading="lazy"></div><b>あなた専任で<br>最後まで伴走</b></div>
+    </div>
+    <p class="cap" style="margin-top:calc(var(--s2)*-1);margin-bottom:var(--s3)">※写真はイメージ（AI生成）です。</p>
+    <div class="sup-list">
+      <div class="sup rv"><div class="sup-img"><img src="assets/photos/sup1.jpg" alt="" loading="lazy"></div><div class="sup-b"><span class="tag">SUPPORT 1</span><h3>「自分の強み」探し</h3><p>あなたが気づいていない「本当の価値」を、私たちが言語化し、武器へと変えます。</p><span class="fix">落とし穴1を解消</span></div></div>
+      <div class="sup rv"><div class="sup-img"><img src="assets/photos/sup2.jpg" alt="" loading="lazy"></div><div class="sup-b"><span class="tag">SUPPORT 2</span><h3>「通る書類」作成</h3><p>プロの視点で、企業の目を引く履歴書・職務経歴書を代行・添削します。</p><span class="fix">落とし穴2を解消</span></div></div>
+      <div class="sup rv"><div class="sup-img"><img src="assets/photos/sup3.jpg" alt="" loading="lazy"></div><div class="sup-b"><span class="tag">SUPPORT 3</span><h3>「理想の企業」選び</h3><p>広大な求人の中から、定着率97%の実績に基づいた「あなたに合う1社」を厳選します。</p><span class="fix">落とし穴3を解消</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 中間CTA -->
+<section class="mid">
+  <div class="wrap">
+    <h3>最初の一歩は、<em>LINEで話すだけ。</em><br>履歴書も、準備も要りません。</h3>
+    <div class="cta-wrap">
+      <a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>LINEで無料相談する</span><span class="ar">›</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 理由 ============ -->
+<section class="bg-ml2" id="reasons">
+  <div class="band">選ばれる３つの理由</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">数字が、ジョブファイの<br><mark>「本気」</mark>を証明します</h2>
+    <div class="rs-list" style="margin-top:var(--s4)">
+      <article class="rs rv">
+        <img class="rs-img" src="assets/photos/r1.jpg" alt="" loading="lazy">
+        <div class="rs-top"><div class="rs-stat"><b><span data-count="95">95</span><i>%</i></b><small>以上</small></div><div><span class="pt-lb">REASON 01</span><h3>【内定率95%以上】の突破力</h3></div></div>
+        <div class="rs-b"><p>あなたの「隠れた強み」を言語化し、企業に突き刺さるアピールに変えるプロの技術があるから、未経験からでも確実に内定を勝ち取れます。</p>
+          <div class="why"><b>なぜ可能？</b><p>応募前に「強み」と「伝え方」を固めるから。書類・面接のどちらも、企業の視点で仕上げます。</p></div></div>
+      </article>
+      <article class="rs rv">
+        <img class="rs-img" src="assets/photos/r2.jpg" alt="" loading="lazy">
+        <div class="rs-top"><div class="rs-stat"><b><span data-count="96">96</span><i>%</i></b><small>以上</small></div><div><span class="pt-lb">REASON 02</span><h3>【年収アップ率96%以上】の交渉力</h3></div></div>
+        <div class="rs-b"><p>目先の給料だけでなく、5年、10年先も上がり続けるキャリアプランを構築。プロの交渉力で、相談者の96%以上が年収アップに成功しています。</p>
+          <div class="why"><b>なぜ可能？</b><p>年収は「どの会社・どの職種に入るか」で大きく決まります。自分では言いにくい条件も、プロが代わりに交渉します。</p></div></div>
+      </article>
+      <article class="rs rv">
+        <img class="rs-img" src="assets/photos/r3.jpg" alt="" loading="lazy">
+        <div class="rs-top"><div class="rs-stat"><b><span data-count="97">97</span><i>%</i></b><small>以上</small></div><div><span class="pt-lb">REASON 03</span><h3>【定着率97%以上】の目利き力</h3></div></div>
+        <div class="rs-b"><p>「入ってみたらブラックだった」を徹底排除。現場のリアルな裏側を熟知しているからこそ、あなたが自分らしく長く続けられる場所だけを厳選します。</p>
+          <div class="why"><b>なぜ可能？</b><p>求人票の数字だけでなく、職場の雰囲気・働き方の実態まで見て、あなたに合うかを判断するから。</p></div></div>
+      </article>
+    </div>
+    <p class="cap">※数値は当社調べ。成果を保証するものではありません。</p>
+  </div>
+</section>
+
+<!-- ============ 入社前チェック5 ============ -->
+<section class="bg-cream" id="check5">
+  <div class="band">プロの目利きを、少しだけ公開</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">入社前に必ず確認したい<br><mark>5つのポイント</mark></h2>
+    <div class="lead"><p>「入ってみたらブラックだった」を避けるために、プロが必ず見ているポイントです。今日から使えますので、ぜひ参考にしてください。</p></div>
+    <div class="ph wide rev rv" style="margin-top:var(--s4)"><img src="assets/photos/check5.jpg" alt="チェックリストを持つ女性" loading="lazy"></div>
+    <div class="now-pts" style="max-width:760px;margin-inline:auto">
+      <div class="pt rv chk"><span class="n">1</span><div><h4>研修・教育の「中身」</h4><p>制度が「ある」だけでなく、誰が・どのくらいの期間・どう教えるのか。未経験者が実際に育っているかまで確認します。</p></div></div>
+      <div class="pt rv chk"><span class="n">2</span><div><h4>1年後・3年後の「自分の姿」</h4><p>先輩社員のキャリアが具体的に描けるか。描けない会社は、成長の道筋が曖昧なことがあります。</p></div></div>
+      <div class="pt rv chk"><span class="n">3</span><div><h4>平均勤続年数と離職の状況</h4><p>人が定着している会社は、働きやすい環境が整っている可能性が高くなります。</p></div></div>
+      <div class="pt rv chk"><span class="n">4</span><div><h4>残業の「実態」</h4><p>求人票の平均だけでなく、繁忙期や部署ごとの差まで確認します。</p></div></div>
+      <div class="pt rv chk"><span class="n">5</span><div><h4>評価と給与の「仕組み」</h4><p>何を頑張れば評価され、収入が上がるのか。ここが曖昧だと、頑張りが報われにくくなります。</p></div></div>
+    </div>
+    <div class="lead" style="margin-top:var(--s4)"><p>でも、求人票だけでこれを見抜くのは簡単ではありません。<b>だから私たちが、あなたの代わりに「中の実態」まで確かめます。</b></p></div>
+  </div>
+</section>
+
+<!-- ============ 比較 ============ -->
+<section class="bg-ml">
+  <div class="band">一人で頑張るのと、何が違う？</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">「一人で転職活動」と<br><mark>ここまで違います</mark></h2>
+    <div class="cmp rv" style="margin-top:var(--s4)">
+      <div class="cr hd"><div>サポート内容</div><div>一人で</div><div class="us">ジョブファイ</div></div>
+      <div class="cr"><div>強みの言語化</div><div><span class="mk2 x">×</span></div><div class="us"><span class="mk2 o">◎</span><small>プロが一緒に発掘</small></div></div>
+      <div class="cr"><div>書類の添削・代行</div><div><span class="mk2 t">△</span></div><div class="us"><span class="mk2 o">◎</span><small>通る書類に仕上げる</small></div></div>
+      <div class="cr"><div>求人の選び方</div><div><span class="mk2 t">△</span></div><div class="us"><span class="mk2 o">◎</span><small>定着率97%の実績</small></div></div>
+      <div class="cr"><div>面接対策</div><div><span class="mk2 x">×</span></div><div class="us"><span class="mk2 o">◎</span><small>企業別に練習</small></div></div>
+      <div class="cr"><div>年収・条件の交渉</div><div><span class="mk2 x">×</span></div><div class="us"><span class="mk2 o">◎</span><small>プロが代わりに交渉</small></div></div>
+      <div class="cr"><div>入社後のフォロー</div><div><span class="mk2 x">×</span></div><div class="us"><span class="mk2 o">◎</span><small>内定後も伴走</small></div></div>
+      <div class="cr"><div>費用</div><div><b>0円</b></div><div class="us"><b style="color:var(--g)">0円</b><small>すべて無料</small></div></div>
+    </div>
+    <p class="fn">※一般的な傾向をもとにした比較です。</p>
+  </div>
+</section>
+
+<!-- ============ 事例 ============ -->
+<section id="cases" style="background:#fff">
+  <div class="band">転職成功事例</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">「私には無理」から始まった、<br><mark>3人のリアルな変化</mark></h2>
+    <div class="case-row" style="margin-top:var(--s4)">
+      <article class="case">
+        <div class="case-ph"><img src="assets/photos/case1.jpg" alt="Sさん" loading="lazy"><span class="lb">CASE 01</span><div class="up"><b>+100<span>万円</span></b><small>年収UP!</small></div></div>
+        <div class="case-b"><p class="who">24歳 女性 Sさん</p><h3>フリーターから「憧れのリモート事務」へ</h3>
+          <div class="ba"><div><small>BEFORE</small>飲食店<br>アルバイト</div><i>▶</i><div class="af"><small>AFTER</small>Web広告代理店<br>事務職（正社員）</div></div>
+          <div class="pay">290<span>万円</span>→<b>390</b><span>万円</span></div>
+          <p class="voice">通勤時間がなくなり、自分の時間が増えました。強みを見つけてくれたおかげです！</p></div>
+      </article>
+      <article class="case">
+        <div class="case-ph"><img src="assets/photos/case2.jpg" alt="Mさん" loading="lazy"><span class="lb">CASE 02</span><div class="up"><b>+120<span>万円</span></b><small>年収UP!</small></div></div>
+        <div class="case-b"><p class="who">25歳 男性 Mさん</p><h3>不規則なシフトから「土日祝休みのホワイト企業」へ</h3>
+          <div class="ba"><div><small>BEFORE</small>小売店<br>販売員</div><i>▶</i><div class="af"><small>AFTER</small>大手メーカー<br>採用アシスタント</div></div>
+          <div class="pay">200<span>万円</span>→<b>400</b><span>万円</span></div>
+          <p class="voice">毎日2時に起きていた生活から、初めて土日休みを手に入れ、年収も大幅に上がりました。</p></div>
+      </article>
+      <article class="case">
+        <div class="case-ph"><img src="assets/photos/case3.jpg" alt="Tさん" loading="lazy"><span class="lb">CASE 03</span><div class="up"><b>+130<span>万円</span></b><small>年収UP!</small></div></div>
+        <div class="case-b"><p class="who">27歳 男性 Tさん</p><h3>スキルなしの不安を払拭！一生モノの専門職へ</h3>
+          <div class="ba"><div><small>BEFORE</small>営業職<br>（正社員）</div><i>▶</i><div class="af"><small>AFTER</small>ITエンジニア<br>（正社員）</div></div>
+          <div class="pay">400<span>万円</span>→<b>530</b><span>万円</span></div>
+          <p class="voice">残業の多い生活から、一生モノの専門職へ。人生の価値を再定義できました。</p></div>
+      </article>
+    </div>
+    <p class="swipe">横にスワイプして他の事例を見る</p>
+    <p class="cap">※個人の感想であり、成果を保証するものではありません。写真はイメージ（AI生成）です。</p>
+  </div>
+</section>
+
+<!-- ============ 想い ============ -->
+<section class="bg-ml2" id="mission">
+  <div class="band">ジョブファイの想い</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">「経験がない」を理由に、<br><mark>可能性を諦めてほしくない</mark></h2>
+    <div class="mission" style="margin-top:var(--s4)">
+      <div class="ph rv"><img src="assets/photos/team.jpg" alt="笑顔で働く若手社員たち" loading="lazy"></div>
+      <div class="mission-t rv">
+        <p>20代は、まだ何者にもなれる時期です。それなのに「未経験だから」「フリーターだから」と、自分で可能性にフタをしてしまう人が多くいます。</p>
+        <p>私たちは、そんなあなたの<b>「隠れた強み」を見つけ出し、それを活かせる場所まで一緒に歩く</b>ために、20代・未経験に特化したキャリア支援をしています。</p>
+        <p>内定はゴールではなく、スタートです。<b>入社後に「ここで良かった」と思えるまで</b>、責任を持って伴走します。</p>
+        <p class="sign">ジョブファイ キャリアアドバイザー一同</p>
+      </div>
+    </div>
+    <h3 class="sub-h">3つのお約束</h3>
+    <div class="now-pts" style="max-width:760px;margin-inline:auto">
+      <div class="pt rv vow"><span class="n">1</span><div><h4>あなたの「強み」から始めます</h4><p>条件ではなく、あなた自身を理解するところからスタートします。</p></div></div>
+      <div class="pt rv vow"><span class="n">2</span><div><h4>無理に転職は勧めません</h4><p>「まだ決めていない」でも大丈夫。納得できる答えが出るまで付き合います。</p></div></div>
+      <div class="pt rv vow"><span class="n">3</span><div><h4>内定後も、責任を持ちます</h4><p>入社後に定着できるかまで見据えて、企業をご提案します。</p></div></div>
+    </div>
+    <div class="cta-wrap" style="margin-top:var(--s4)"><a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>まずは話を聞いてみる</span><span class="ar">›</span></a></div>
+  </div>
+</section>
+
+<!-- ============ 30分で何が起きる ============ -->
+<section class="bg-cream" id="day">
+  <div class="band">無料相談の当日は？</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">たった30分で、<br><mark>「何をすればいいか」</mark>が分かります</h2>
+    <div class="lead"><p>「相談って、何を聞かれるの？」「営業されない？」そんな不安を先にお答えします。当日は、こんな流れで進みます。</p></div>
+    <div class="day-grid" style="margin-top:var(--s4)">
+      <div>
+        <ul class="tl rv">
+          <li><span class="t"><b>0-5</b><small>分</small></span><h4>今の状況をお聞きします</h4><p>仕事のこと、不安なこと、どうなりたいか。うまく話せなくても大丈夫です。</p></li>
+          <li><span class="t"><b>5-20</b><small>分</small></span><h4>あなたの「強み」を一緒に発掘</h4><p>ご自身では「普通」と思っていることの中から、企業に評価される価値を見つけます。</p></li>
+          <li><span class="t"><b>20-30</b><small>分</small></span><h4>次の一歩と「作戦」を決めます</h4><p>あなたに合う方向性と、進め方をお伝えします。応募の義務はありません。</p></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ph day-ph rv"><img src="assets/photos/consult.jpg" alt="明るい場所で相談する様子" loading="lazy"></div>
+        <div class="take rv"><h4>30分で持ち帰れるもの</h4>
+          <ul><li>自分の「強み」が言葉になる</li><li>今の「市場価値」がわかる</li><li>合う「会社の方向性」が決まる</li><li>次の一歩の「作戦」が手に入る</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 流れ ============ -->
+<section id="flow" style="background:#fff">
+  <div class="band">サービスの流れ</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">最初の一歩は、<br><mark>LINEを追加するだけ</mark></h2>
+    <div class="flow-grid" style="margin-top:var(--s4)">
+      <div class="steps rv">
+        <div class="step"><div class="sn"><img src="assets/photos/line_woman.jpg" alt="" loading="lazy"><em>1</em></div><div><h3>STEP 1｜LINE友だち追加・面談予約</h3><p>公式LINEを追加。自動メッセージに従い、希望日時を送信して予約完了。</p><span class="tm">所要 約30秒</span></div></div>
+        <div class="step"><div class="sn"><img src="assets/photos/advisor_f.jpg" alt="" loading="lazy"><em>2</em></div><div><h3>STEP 2｜無料カウンセリング（30分〜）</h3><p>「作戦会議」で現状を整理。クイック相談も、じっくり相談もどちらも対応。</p></div></div>
+        <div class="step"><div class="sn"><img src="assets/photos/consult.jpg" alt="" loading="lazy"><em>3</em></div><div><h3>STEP 3｜戦略立案・求人提案</h3><p>価値最大化のため、定着率97%の優良企業を厳選して提案します。</p></div></div>
+        <div class="step"><div class="sn"><img src="assets/photos/case3.jpg" alt="" loading="lazy"><em>4</em></div><div><h3>STEP 4｜内定まで徹底伴走</h3><p>書類添削から条件交渉まで、専属で支え抜きます。</p></div></div>
+      </div>
+      <div class="phone rv"><div class="scr">
+        <div class="chh"><img src="assets/photos/advisor_f.jpg" alt=""><div><b>ジョブファイ 公式</b><small>● 返信は最短1分</small></div></div>
+        <div class="chb">
+          <div class="msg l"><b>友だち追加ありがとうございます！</b><br>まずは30分の無料相談から始めましょう。</div>
+          <div class="msg l">ご希望の<b>日時</b>を送ってください👇<div class="qk"><span>平日夜</span><span>土日</span><span>今週中</span></div></div>
+          <div class="msg r">今週の土曜、10時でお願いします！</div>
+          <div class="msg l"><b>予約が完了しました✨</b><br>当日は強みを一緒に見つけましょう。</div>
+        </div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 向き・不向き ============ -->
+<section class="bg-cream" id="fit">
+  <div class="band">こんな方におすすめです</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">ジョブファイが<br><mark>向いている方・向いていない方</mark></h2>
+    <div class="lead"><p>正直にお伝えします。ジョブファイは、すべての方に合うサービスではありません。</p></div>
+    <div class="ph wide rv"><img src="assets/photos/fit.jpg" alt="ノートを手にカフェで微笑む女性" loading="lazy"></div>
+    <div class="fit-grid">
+      <div class="fit yes rv"><h3>こんな方に向いています</h3><ul><li>今の自分を変えたい気持ちがある</li><li>未経験でも、長く働ける環境で成長したい</li><li>年収や働き方を、現実的に上げたい</li><li>一人で進めることに限界を感じている</li><li>プロに任せるところは、任せたい</li></ul></div>
+      <div class="fit no rv"><h3>こんな方には向いていません</h3><ul><li>何もせずに、すぐ高収入で楽な仕事だけを求めている</li><li>アドバイスを聞かず、条件の押し通しだけをしたい</li><li>転職の意思がなく、情報収集すら不要と考えている</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="bg-ml2" id="faq">
+  <div class="band">よくある質問</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">ご不安な点は、<br><mark>ここで解消してください</mark></h2>
+    <div class="ask rv"><img src="assets/photos/advisor_m.jpg" alt="" loading="lazy"><p>どんな小さな不安でも、<br>お気軽にご相談ください。</p></div>
+    <div class="faq-list" style="margin-top:var(--s3)">
+      <details><summary><span class="q">Q</span>未経験・フリーターでも、本当に正社員になれますか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>はい、可能です。</b>未経験・フリーターの方こそ、強みの伝え方と企業選びで結果が大きく変わります。ジョブファイは20代・未経験に特化して支援しています。</div></div></details>
+      <details><summary><span class="q">Q</span>まだ転職するか決めていません。相談だけでも大丈夫ですか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>もちろん大丈夫です。</b>「まずは話を聞いてみたい」という方こそ大歓迎。無理に転職を勧めることはありません。</div></div></details>
+      <details><summary><span class="q">Q</span>紹介された企業には、必ず応募しなければなりませんか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>いいえ、応募は義務ではありません。</b>ご自身が納得できる企業だけを選んでいただけます。</div></div></details>
+      <details><summary><span class="q">Q</span>地方在住ですが、相談や求人紹介は可能ですか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>はい、可能です。</b>LINEやオンラインで相談できますので、お住まいの地域を問わずご利用いただけます。</div></div></details>
+      <details><summary><span class="q">Q</span>今の仕事を続けながらでも相談できますか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>はい、できます。</b>平日夜・土日のご相談も可能です。LINEで希望日時をお送りください。</div></div></details>
+      <details><summary><span class="q">Q</span>面接が苦手でも大丈夫ですか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>大丈夫です。</b>企業ごとに想定される質問を一緒に整理し、話し方の練習まで行います。「何を話せばいいか」が決まるだけで、面接は大きく楽になります。</div></div></details>
+      <details><summary><span class="q">Q</span>職歴にブランクがあっても相談できますか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>はい、ご相談ください。</b>ブランクの理由や今後の意欲を、前向きに伝える方法を一緒に考えます。</div></div></details>
+      <details><summary><span class="q">Q</span>本当にすべて無料ですか？<span class="pm"></span></summary><div class="ans"><span class="a">A</span><div><b>はい、ご利用者様の費用は一切かかりません。</b>相談から内定後のフォローまで、すべて無料でご利用いただけます。</div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1年後 ＋ 最終CTA ============ -->
+<section class="bg-cream">
+  <div class="band">1年後のあなたへ</div>
+  <div class="wrap sec">
+    <h2 class="h2" style="margin-top:0">1年後、<br><mark>どちらの自分</mark>でいたいですか？</h2>
+    <div class="future">
+      <div class="fu stay rv"><img src="assets/photos/worry_woman.jpg" alt="" loading="lazy"><div class="fu-b"><span class="lb">動かなかった1年後</span><h4>気づけば、また同じ毎日…</h4><ul><li>将来の不安は、そのまま</li><li>給料も、働き方も変わらない</li><li>「あの時動いていれば」と思う</li></ul></div></div>
+      <div class="fu go rv"><img src="assets/photos/future_man.jpg" alt="" loading="lazy"><div class="fu-b"><span class="lb">今日動いた1年後</span><h4>自分の強みで、働けている</h4><ul><li>自分に合う環境で、自信がついた</li><li>年収も、休日も、納得できる形に</li><li>「あの時、動いてよかった」と思う</li></ul></div></div>
+    </div>
+    <p class="cap">※写真はイメージ（AI生成）です。</p>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <img class="final-av" src="assets/photos/line_woman.jpg" alt="" loading="lazy">
+    <h2>あなたのキャリア、<br><mark>ここから変えませんか？</mark></h2>
+    <div class="lead"><p>一人で悩む時間は、もう終わり。プロと一緒に、あなただけの正解を見つけましょう。<b>まずは30分のカジュアルな相談から。</b></p></div>
+    <div class="oath rv">
+      <span class="seal"><i>ご利用者様</i><b>0円</b><i>完全無料</i></span>
+      <div class="oath-h"><small>安心してご相談いただくための</small><b>4つのお約束</b></div>
+      <ol class="oath-list">
+        <li><span class="k"><small>約束</small>1</span><div><h4>費用は、一切いただきません</h4><p>相談料・紹介料など、あなたの負担はありません。</p></div></li>
+        <li><span class="k"><small>約束</small>2</span><div><h4>無理な勧誘は、しません</h4><p>「まだ決めていない」でも大丈夫。納得できるまで、急かしません。</p></div></li>
+        <li><span class="k"><small>約束</small>3</span><div><h4>応募は、完全に自由です</h4><p>ご紹介した企業でも、合わなければお断りしてOKです。</p></div></li>
+        <li><span class="k"><small>約束</small>4</span><div><h4>相談だけでも、歓迎です</h4><p>履歴書も準備も不要。LINEで話すだけから始められます。</p></div></li>
+      </ol>
+    </div>
+    <div class="final-card rv">
+      <span class="rib">LINEで予約するだけ</span>
+      <div class="price-row"><small>相談料・紹介料</small><b>0</b><span>円</span></div>
+      <ul class="pr"><li>予約は30秒・準備は一切不要</li><li>最短30分のクイック相談も可能</li><li>紹介された企業への応募は自由</li></ul>
+      <div class="cta-wrap">
+        <a class="cta" href="https://line.me/R/" target="_blank" rel="noopener"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>LINEで無料相談を予約する</span><span class="ar">›</span></a>
+        <p class="cta-note">相談だけでもOK／無理な勧誘は一切ありません</p>
+      </div>
+    </div>
+    <div class="ps rv"><b>P.S.</b><p>「もう少し考えてから…」その気持ちも、よく分かります。でも、考えている間にも時間は進みます。<b>相談は0円で、応募の義務もありません。</b>まずは30秒、LINEを追加するところから始めてみてください。</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="logo"><i>J</i>ジョブファイ</a>
+    <p>株式会社ReValueが運営する、20代・未経験特化のキャリア支援サービス「ジョブファイ」。あなたの価値を再定義し、理想のキャリアへ導きます。</p>
+    <div class="f-bot"><span>© 2026 ReValue Inc. All rights reserved.</span><div><a href="#">プライバシーポリシー</a><a href="#">運営会社</a><a href="#">利用規約</a></div></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>0円・30秒で予約完了</small>LINEで無料相談する</span><span class="ar">›</span></a></div>
+
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const st=$('#sticky'),hero=$('.hero'),fin=$('#contact');
+function onScroll(){
+  const past=scrollY>hero.offsetHeight*.55;
+  const nearEnd=fin.getBoundingClientRect().top<innerHeight*.7;
+  st.classList.toggle('on',past&&!nearEnd);
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+// 数字カウントアップ（見えた時だけ）
+function count(el){const to=+el.dataset.count,t0=performance.now(),d=1200;el.textContent='0';
+  (function f(t){const p=Math.min(1,(t-t0)/d);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  $$('[data-count]',e.target).forEach(count);io.unobserve(e.target)}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+const bd=$('.badges');if(bd){const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$('[data-count]',bd).forEach(count);io2.disconnect()}}),{threshold:.5});io2.observe(bd)}
+// セルフチェック
+(function(){
+  const boxes=$$('#selfcheck input'),sc=$('#score'),bar=$('#mbar'),msg=$('#mmsg'),cta=$('#mcta');
+  if(!boxes.length)return;
+  const M=[
+    '気になる項目をタップすると、いまの状態をお伝えします。',
+    'まだ「小さなモヤモヤ」の段階です。ここで動ける人ほど、選択肢を広く持てます。',
+    'まだ「小さなモヤモヤ」の段階です。ここで動ける人ほど、選択肢を広く持てます。',
+    '「このままではまずいかも」という直感は、たいてい当たっています。放置するほど、動くハードルは上がります。',
+    '「このままではまずいかも」という直感は、たいてい当たっています。放置するほど、動くハードルは上がります。',
+    'かなり強いサインです。その悩みの多くは、準備の「順番」を変えるだけで解決できます。まず30分、話してみませんか？',
+    'かなり強いサインです。その悩みの多くは、準備の「順番」を変えるだけで解決できます。まず30分、話してみませんか？',
+    'すべて当てはまったあなたこそ、いま動く価値があります。一人で抱え込まず、プロに任せてください。'
+  ];
+  boxes.forEach(b=>b.addEventListener('change',()=>{
+    const n=boxes.filter(x=>x.checked).length;
+    sc.textContent=n;bar.style.width=(n/7*100)+'%';msg.textContent=M[n];cta.hidden=n<1;
+  }));
+})();
+// FAQ：1つだけ開く
+$$('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('details').forEach(o=>o!==d&&(o.open=false))}));
+</script>
+</body>
+</html>
