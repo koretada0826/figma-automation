@@ -85,37 +85,59 @@ header .in{display:flex;align-items:center;justify-content:space-between;height:
   .hnav a:hover{color:var(--g)}
 }
 
-/* ---- HERO ---- */
-.hero{background:linear-gradient(180deg,var(--ml) 0,#fff 100%);padding:80px 0 var(--s4);position:relative;overflow:hidden}
-.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:var(--m);opacity:.28}
-.hero::before{width:300px;height:300px;right:-120px;top:40px}
-.hero::after{width:180px;height:180px;left:-80px;bottom:30%}
-.hero-grid{position:relative;z-index:1;display:grid;gap:var(--s3);grid-template-areas:"copy" "photo" "cta"}
+/* ---- HERO（FV：濃緑・大見出し・実績バッジ・即CTA） ---- */
+.hero{background:var(--gd);color:#fff;padding:76px 0 var(--s4);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px);pointer-events:none}
+.hero::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--g);opacity:.55;right:-190px;top:-110px}
+.hero-grid{position:relative;z-index:1;display:grid;gap:var(--s2);grid-template-areas:"copy" "photo" "cta"}
 .hero-copy{grid-area:copy;text-align:center}
-.kicker{display:inline-block;background:var(--g);color:#fff;font-weight:900;font-size:13px;padding:5px 14px;border-radius:6px;letter-spacing:.04em}
-.hero h1{font-size:clamp(27px,7.8vw,54px);font-weight:900;line-height:1.4;margin-top:var(--s2);letter-spacing:-.01em}
-.hero h1 .s{display:block;font-size:.56em;color:var(--sub);font-weight:700;margin-bottom:4px;letter-spacing:.02em}
-.hero h1 mark{background:var(--y);color:var(--ink);padding:0 .14em;border-radius:6px}
-.hero-photo{grid-area:photo;position:relative;width:78%;max-width:340px;margin-inline:auto}
-.hero-photo .ph img{aspect-ratio:4/5}
-.badges{display:flex;justify-content:center;gap:8px;margin:-36px -14px 0;position:relative;z-index:3}
-.bd{flex:1;max-width:108px;aspect-ratio:1;border-radius:50%;background:#fff;border:3px solid var(--m);box-shadow:var(--sh);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.1}
-.bd small{font-size:10px;font-weight:700;color:var(--sub);letter-spacing:.02em}
-.bd b{font-family:var(--num);font-weight:900;font-size:27px;color:var(--g);margin-top:3px}
-.bd b i{font-style:normal;font-size:.55em}
-.hero-cta{grid-area:cta}
-.hero-cta .lead{margin-bottom:var(--s3);text-align:left}
-.hero-cta .lead b{color:var(--g)}
+.fv-call{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:13.5px;color:var(--y);letter-spacing:.04em}
+.fv-call::before,.fv-call::after{content:"";width:18px;height:2px;background:var(--y);transform:rotate(-60deg)}
+.fv-call::after{transform:rotate(60deg)}
+.hero h1{font-weight:900;line-height:1.3;margin-top:10px;letter-spacing:-.01em}
+.hero h1 .s{display:block;font-size:clamp(17px,5vw,28px);color:#d6efdc;margin-bottom:6px;letter-spacing:.02em}
+.hero h1 .b{display:block;font-size:clamp(33px,10vw,62px);color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.hero h1 mark{display:inline-block;background:var(--y);color:var(--ink);padding:.02em .2em;border-radius:8px;margin-left:.08em;transform:rotate(-2deg);box-shadow:0 5px 0 rgba(0,0,0,.22);text-shadow:none}
+.fv-sub{margin-top:var(--s2);font-size:14px;font-weight:700;line-height:1.75;color:#e6f5ea}
+.fv-sub b{color:var(--y);font-weight:900}
+.hero-photo{grid-area:photo;position:relative;margin-top:var(--s1)}
+.hero-photo .ph::before{background:var(--y);inset:8px -8px -8px 8px}
+.hero-photo .ph img{width:100%;aspect-ratio:16/11;object-fit:cover;object-position:50% 18%;border-radius:var(--r);border:3px solid #fff}
+.fv-bub{position:absolute;z-index:3;right:-6px;top:-14px;background:#fff;color:var(--ink);border-radius:14px;padding:8px 12px;font-size:11px;font-weight:700;line-height:1.35;box-shadow:0 6px 16px rgba(0,0,0,.28);transform:rotate(3deg);text-align:center}
+.fv-bub b{display:block;font-family:var(--num);font-size:24px;font-weight:900;color:var(--red);line-height:1.1}
+.fv-bub b small{font-size:.55em;font-family:var(--font)}
+.fv-bub::after{content:"";position:absolute;left:18px;bottom:-9px;border:8px solid transparent;border-top:10px solid #fff;border-bottom:0}
+.badges{display:flex;justify-content:center;gap:8px;margin:-30px 0 0;position:relative;z-index:3;padding-inline:6px}
+.bd{flex:1;max-width:112px;aspect-ratio:1;border-radius:50%;background:#fff;color:var(--ink);border:3px solid var(--y);box-shadow:0 6px 14px rgba(0,0,0,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.1;position:relative}
+.bd::before{content:"";position:absolute;inset:3px;border-radius:50%;border:1.5px dashed var(--m)}
+.bd small{font-size:10px;font-weight:900;color:var(--sub);letter-spacing:.02em}
+.bd b{font-family:var(--num);font-weight:900;font-size:30px;color:var(--red);margin-top:3px}
+.bd b i{font-style:normal;font-size:.5em}
+.hero-cta{grid-area:cta;margin-top:var(--s2)}
+.hero-cta .cta-tip{background:var(--y);color:var(--ink)}
+.hero-cta .cta{animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 12px 20px -10px rgba(6,199,85,.7),0 0 0 0 rgba(6,199,85,.55)}70%{box-shadow:0 12px 20px -10px rgba(6,199,85,.7),0 0 0 14px rgba(6,199,85,0)}100%{box-shadow:0 12px 20px -10px rgba(6,199,85,.7),0 0 0 0 rgba(6,199,85,0)}}
+.hero-cta .cta-note{color:#d6efdc}
+.hero-cta .checks{color:#fff;margin-top:var(--s2)}
+.fv-foot{margin-top:var(--s2);font-size:10.5px;line-height:1.6;color:#a9cdb6;text-align:center}
 @media(min-width:768px){
-  .hero{padding:112px 0 var(--s5)}
-  .hero-grid{grid-template-columns:1.1fr .9fr;grid-template-areas:"copy photo" "cta photo";column-gap:var(--s5);align-items:center}
+  .hero{padding:116px 0 var(--s5)}
+  .hero::after{width:760px;height:760px;right:-260px;top:-260px}
+  .hero-grid{grid-template-columns:1.15fr .85fr;grid-template-areas:"copy photo" "cta photo";column-gap:var(--s5);align-items:center}
   .hero-copy{text-align:left;align-self:end}
-  .hero-photo{width:100%;max-width:400px}
+  .hero h1 .s{font-size:30px}
+  .hero h1 .b{font-size:clamp(48px,5.6vw,68px)}
+  .fv-sub{font-size:16.5px;max-width:560px}
+  .hero-photo{max-width:430px;margin-left:auto}
+  .hero-photo .ph img{aspect-ratio:4/5;object-position:50% 20%}
+  .fv-bub{right:-20px;top:20px;font-size:13px;padding:10px 16px}
+  .fv-bub b{font-size:34px}
+  .badges{margin:-46px -20px 0}
+  .bd b{font-size:38px}
   .hero-cta{align-self:start}
-  .hero-cta .lead{text-align:left;margin-inline:0}
   .hero-cta .cta,.hero-cta .cta-wrap{margin-inline:0;text-align:left}
   .hero-cta .checks{justify-content:flex-start}
-  .bd b{font-size:30px}
+  .fv-foot{text-align:left}
 }
 
 /* ---- お悩み ---- */
@@ -545,10 +567,12 @@ footer .logo i{background:var(--m);color:var(--gd)}
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="kicker">20代・未経験特化 キャリア支援サービス</span>
-      <h1><span class="s">一人で悩む10時間より、</span>プロと向き合う<mark>1時間</mark></h1>
+      <span class="fv-call">20代・未経験・フリーターの方へ</span>
+      <h1><span class="s">一人で悩む10時間より、</span><span class="b">プロと向き合う<mark>1時間</mark></span></h1>
+      <p class="fv-sub">内定率<b>95%</b>・年収アップ率<b>96%</b>のプロが、書類づくりから内定後まで。あなたの転職を<b>0円</b>で伴走します。</p>
     </div>
     <div class="hero-photo">
+      <div class="fv-bub">年収アップ事例<b>+100<small>万円</small></b>24歳女性・Sさん</div>
       <div class="ph"><img src="assets/photos/hero_woman.jpg" alt="笑顔で語りかけるキャリアアドバイザー"></div>
       <div class="badges">
         <div class="bd"><small>平均年収UP率</small><b><span data-count="96">96</span><i>%</i></b></div>
@@ -557,12 +581,13 @@ footer .logo i{background:var(--m);color:var(--gd)}
       </div>
     </div>
     <div class="hero-cta">
-      <div class="lead"><p>未経験でも、フリーターでも大丈夫。<b>内定率95%以上・年収アップ率96%以上</b>のプロが、書類づくりから内定後まで、あなたの転職を<b>0円</b>で伴走します。</p></div>
       <div class="cta-wrap">
         <span class="cta-tip">相談だけでもOK・完全無料</span>
         <a class="cta" href="#contact"><svg><use href="#i-line"/></svg><span class="tx"><small>30秒で予約完了</small>LINEで無料相談してみる</span><span class="ar">›</span></a>
         <p class="cta-note">お急ぎの方は「30分」からのクイック相談も可能です</p>
       </div>
+      <ul class="checks"><li>費用0円</li><li>無理な勧誘なし</li><li>履歴書の準備不要</li></ul>
+      <p class="fv-foot">※内定率・年収アップ率・定着率は当社サービス利用者の実績です。事例は個人の結果であり、成果を保証するものではありません。写真はイメージ（AI生成）です。</p>
     </div>
   </div>
 </section>
